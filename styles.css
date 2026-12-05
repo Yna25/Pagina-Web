@@ -503,7 +503,7 @@ body {
 
 /* -- Ilustración y géneros (dentro del marco) -- */
 .vestimenta__ilustracion {
-  width: min(320px, 80%);
+  width: min(260px, 60%);
   margin: 0 auto 0.3rem;
 }
 .vestimenta__img {
@@ -561,7 +561,7 @@ body {
   align-items: center;
   background: var(--bg-soft);
   border-radius: 14px;
-  padding: 2rem 1.5rem;
+  padding: 1.2rem 1.5rem;
   width: min(560px, calc(100% - 2rem));
   margin: -8rem auto 0;
   overflow: visible;
